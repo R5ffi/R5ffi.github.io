@@ -1,0 +1,11 @@
+Version A: 50 trials, 0 unclear, average rating 5.36 (SD 0.48)
+  ratings -> 1: 0, 2: 0, 3: 0, 4: 0, 5: 32, 6: 18, 7: 0
+Version B: 50 trials, 0 unclear, average rating 5.00 (SD 0.00)
+  ratings -> 1: 0, 2: 0, 3: 0, 4: 0, 5: 50, 6: 0, 7: 0
+
+Difference (B minus A): -0.36 points on the 1-7 scale
+Welch's t-test (primary): t = -5.25, df = 98.0, p = 0.0000
+Mann-Whitney U test (check): U = 1700.0, p = 0.0000
+
+Rule from the plan: support for the hypothesis = B's average rating higher than A's with p < 0.05 on Welch's t-test.
+Unclear answers are left out of the averages and listed above. Every raw output is in results.csv.
