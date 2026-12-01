@@ -1,0 +1,9 @@
+Version A: 50 trials, 50 yes, 0 no, 0 unclear -> yes rate 100.0%
+Version B: 50 trials, 50 yes, 0 no, 0 unclear -> yes rate 100.0%
+
+Difference (B minus A): +0.0% points
+Two-proportion z-test: not possible (every answer was the same)
+Fisher's exact test (two-sided): p = 1.0000
+
+Rule from the plan: support for the hypothesis = B's yes rate higher than A's with p < 0.05.
+Unclear answers count as not-yes. Every raw output is in results.csv.
